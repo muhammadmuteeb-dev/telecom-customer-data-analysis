@@ -20,3 +20,5 @@ This project analyzes telecom customer data using Python, Pandas and NumPy.
 ## Output Files
 - MonthlyBill.csv
 - MonthlyBill.xlsx
+# telecom-customer-data-analysis
+Telecom Customer Data Analysis using Python, Pandas and NumPy
